@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KitKat Royal Experience</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#4b0000;
+color:white;
+scroll-behavior:smooth;
+}
+.card img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:10px;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px;
+background:#8b0000;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-weight:bold;
+}
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(#8b0000,#2b0000);
+}
+
+.hero h1{
+font-size:60px;
+le
+tter-spacing:2px;
+text-shadow:2px 2px 8px rgba(0,0,0,0.6);
+}
+.hero button{
+padding:15px 30px;
+border:none;
+background:white;
+color:#8b0000;
+font-weight:bold;
+cursor:pointer;
+margin-top:20px;
+}
+
+.section{
+padding:80px 10%;
+text-align:center;
+}
+
+.history{
+background:#650000;
+}
+
+.about{
+background:#3b0000;
+}
+
+.experience{
+background:#3b0000;
+}
+
+.flavours{
+background:#650000;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+width:220px;
+padding:25px;
+background:white;
+color:black;
+border-radius:12px;
+cursor:pointer;
+transition:0.35s;
+font-weight:bold;
+box-shadow:0 8px 18px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+transform:scale(1.08);
+box-shadow:0 12px 25px rgba(0,0,0,0.5);
+}
+
+
+.animation video{
+width:500px;
+margin-top:40px;
+border-radius:12px;
+}
+
+
+
+.gallery{
+background:#3b0000;
+}
+
+.gallery img{
+width:350px;
+border-radius:10px;
+margin-top:30px;
+}
+
+
+
+.order{
+background:#8b0000;
+padding:80px;
+}
+
+.order button{
+padding:20px 40px;
+font-size:18px;
+border:none;
+background:white;
+color:#8b0000;
+cursor:pointer;
+}
+
+
+
+.contact{
+background:#3b0000;
+}
+
+.contact form{
+max-width:400px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.contact input, .contact textarea{
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+.contact button{
+padding:12px;
+border:none;
+background:#8b0000;
+color:white;
+cursor:pointer;
+}
+
+
+footer{
+background:#2b0000;
+text-align:center;
+padding:20px;
+}
+
+
+
+.popup{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+display:none;
+justify-content:center;
+align-items:center;
+}
+
+.popup-content{
+background:white;
+color:black;
+padding:40px;
+width:450px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.close{
+margin-top:20px;
+cursor:pointer;
+color:red;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div><b>KitKat</b></div>
+
+<div>
+<a href="#home">Home</a>
+<a href="#history">History</a>
+<a href="#about">About</a>
+<a href="#flavours">Flavours</a>
+<a href="#order">Order</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+<h1>Have a Break, Have a KitKat</h1>
+
+<p>Experience the Royal Taste of Chocolate</p>
+
+<button onclick="scrollToFlavours()">Explore Flavours</button>
+
+<div class="animation">
+
+<video autoplay muted loop playsinline>
+<source src="animation1.mp4" type="video/mp4">
+</video>
+
+</div>
+
+</section>
+
+
+<!-- HISTORY -->
+
+<section class="section history" id="history">
+
+<h2>History of KitKat</h2>
+
+<p>
+The Beginning
+In the 1930s, British confectionery company Rowntree's founded KitKat in the United Kingdom. The vision was to create a chocolate bar that could be consumed on-the-go without creating a mess, which lead to the birth of KitKat.
+
+In 1935, a heartwarming treat named "Rowntree's Chocolate Crisp" hit the shelves in stores around the United Kingdom. This delectable snack consisted of layers of wafer cake, covered in creamy milk chocolate. Fast forward to now, and we all know and love it as Nestle KitKat. This somewhat simple name was derived from the Kit Kat Club, an exclusive 18th-century club for the elite in London. The name was chosen to add a hint of sophistication and grandness to this sweet and smooth snack.
+
+When the 1950s came, the KitKat brand was distributed to the Commonwealth countries such as Australia, New Zealand, South Africa, Rhodesia and Canada, where Rowntree had already established a presence. To date, KitKat remains the first choice when needing a quick nibble.
+
+With the help of four TV advertisements and a press campaign, Donald Gillies of the London-based advertising agency JWT initially introduced the catchphrase "Have a break, have a Kit Kat" in 1958. This catchy slogan promoted KitKat as the ultimate snack for taking a break and relaxing, even if it is just for a few seconds or minutes, while you savour the explosion of the various ingredients in your mouth.
+
+Fun fact: During the second World War, KitKat bars became a precious commodity. They were added to soldiers' food parcels, which sparked an increase in popularity for the chocolate fingers. Who knew a chocolate bar could make history?
+
+
+1
+The Big Break
+In the 1980s, Nestlé, a Swiss multinational food and beverage company, acquired Rowntree's, the original producer of KitKat. Since then, Nestlé has taken over manufacturing and distribution of this popular snack, leading to its widespread global availability. Currently, KitKat is sold in over 80 countries and is one of the most popular chocolate bars worldwide. Through the years, Nestlé has released a variety of KitKat flavors to cater to different tastes and preferences to the extent of having vegan and halaal options in some countries.
+
+Big Break
+
+1
+Need A Break ?
+KitKat has a variety of flavours, ranging from Chunky to Senses, and even Dark and Mini versions.
+
+KitKat's packaging has become the ultimate trademark of the brand, with its bold red and white shades and the iconic line, "Have a Break, Have a KitKat."
+
+Nestlé KitKat has been a well-loved and favoured chocolate bar throughout its existence, well-known for its delightful blend of crispy wafers and smooth milk chocolate. It has become a classic snack enjoyed by people of all ages and races, thanks to its innovative concepts, world class ingredients, and successful marketing techniques, which have all contributed to its long-term triumph.
+
+KitKat has never been more relevant than it is now, especially in our busy and forever changing world, when combined with the straightforward advice to "Have a break, have a Kit Kat."
+</p>
+
+<div class="animation">
+
+<video autoplay muted loop playsinline>
+<source src="animation2.mp4" type="video/mp4">
+</video>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section about" id="about">
+
+<h2>About KitKat</h2>
+
+<p>
+KitKat is one of the most popular chocolate bars in the world. 
+The perfect combination of crispy wafer and creamy chocolate 
+makes it a favourite snack for millions.
+</p>
+
+</section>
+
+<section class="section experience" id="experience">
+
+<h2>KitKat Chocolate Experience</h2>
+
+<p>
+Enjoying a KitKat is more than just eating chocolate – it is about taking a relaxing break.
+Each bar is made with crispy wafer layers covered in smooth chocolate that creates the
+perfect balance of crunch and sweetness.
+</p>
+
+<p>
+From classic chocolate to exciting flavours like dark chocolate, caramel, matcha and
+hazelnut, every KitKat gives a unique taste experience. The iconic snap when you break
+a finger of the bar makes every bite satisfying.
+</p>
+
+<p>
+Whether you are enjoying it during a study break, with friends, or as a quick sweet treat,
+KitKat delivers a delicious chocolate experience that people around the world love.
+</p>
+
+</section>
+
+
+<!-- FLAVOURS -->
+
+<section class="section flavours" id="flavours">
+
+<h2>Popular KitKat Flavours</h2>
+
+
+<div class="cards">
+
+<div class="card">
+<img src="classic.jpg" onclick="showInfo('classic')" style="cursor:pointer;">
+<p>Classic</p>
+</div>
+
+<div class="card">
+<img src="dark.jpg" onclick="showInfo('dark')" style="cursor:pointer;">
+<p>Dark Chocolate</p>
+</div>
+
+<div class="card">
+<img src="caramel.jpg" onclick="showInfo('caramel')" style="cursor:pointer;">
+<p>Caramel</p>
+</div>
+
+<div class="card">
+<img src="matcha.jpg" onclick="showInfo('matcha')" style="cursor:pointer;">
+<p>Matcha</p>
+</div>
+
+<div class="card">
+<img src="hazelnut.jpg" onclick="showInfo('hazelnut')" style="cursor:pointer;">
+<p>Hazelnut</p>
+</div>
+
+</div>
+
+
+</section>
+
+
+<!-- IMAGE -->
+
+<section class="section gallery">
+
+<h2>KitKat Chocolate Experience</h2>
+
+<img src="kitkat.jpg">
+
+</section>
+
+
+<!-- ORDER -->
+
+<section class="order" id="order">
+
+<h2>Order Your Favourite KitKat</h2>
+
+<button onclick="openOrder()">Order Now</button>
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="section contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+
+<footer>
+
+© KitKat Experience Website by Manshi Kumari 4k EN24CS3010608
+
+</footer>
+
+
+<!-- POPUP -->
+
+<div class="popup" id="popup">
+
+<div class="popup-content">
+
+<h3 id="flavourTitle"></h3>
+
+<p id="flavourText"></p>
+
+<div class="close" onclick="closePopup()">Close</div>
+
+</div>
+
+</div>
+
+<div class="popup" id="orderPopup">
+
+<div class="popup-content">
+
+<h3>Order KitKat</h3>
+
+<p>Select your favourite KitKat flavour and enjoy the delicious chocolate break!</p>
+
+<button onclick="alert('Order placed successfully!')">Confirm Order</button>
+
+<div class="close" onclick="closeOrder()">Close</div>
+
+</div>
+
+</div>
+
+
+<script>
+function openOrder(){
+document.getElementById("orderPopup").style.display="flex";
+}
+
+function closeOrder(){
+document.getElementById("orderPopup").style.display="none";
+}
+
+function scrollToFlavours(){
+document.getElementById("flavours").scrollIntoView();
+}
+
+function showInfo(type){
+
+let title="";
+let text="";
+
+if(type=="classic"){
+title="Classic KitKat";
+text="The original KitKat with crispy wafer layers covered in smooth milk chocolate.The classic KitKat bar, known for its two or four pieces, or fingers, is a chocolate confectionery that has been a staple in many households for decades. Each finger is a layer of wafer cake covered in a thin coating of milk chocolate, providing a satisfying texture and a nostalgic experience. The KitKat brand has evolved over the years, introducing various flavors and adaptations to cater to different tastes and cultural preferences. Despite its long history, KitKat remains a beloved treat, symbolizing moments of pause and enjoyment in everyday life.";
+}
+
+if(type=="dark"){
+title="Dark Chocolate KitKat";
+text="A richer chocolate flavour made with deep cocoa taste.KitKat Delights Dark Wafer Chocolate is a delightful treat that combines the rich flavor of dark chocolate with the crispy texture of wafer. Each piece is designed to be broken off easily, allowing for a satisfying crunch and a taste of chocolate. The product is manufactured by Nestlé India Limited and is available in a 150 g pack. Customers have praised the chocolate for its rich dark chocolate flavor and the perfect balance between wafer and chocolate, with some describing it as the best in wafer form. The product is available for purchase online and is known for its quality and taste.";
+}
+
+if(type=="caramel"){
+title="Caramel KitKat";
+text="A rich caramel flavored KitKat with smooth chocolate and crispy wafer layers.KitKat Delights Caramel is a delightful treat that combines the rich chocolate flavor with a crispy wafer. It is available in various pack sizes, including a 600 g pack of 12, and can be purchased online in India. The product is known for its indulgent caramel flavor and is a favorite among chocolate lovers.";
+}
+
+if(type=="matcha"){
+title="Matcha KitKat";
+text="A famous Japanese flavour made with green tea powder.The KitKat Matcha Chocolat flavor is a delightful treat that combines the rich, earthy notes of matcha with the creamy milk and smooth white chocolate of KitKat. This flavor is not only a delicious snack but also a perfect match for green tea lovers. The KitKat Matcha Chocolat flavor is available in a pack of 10, and it is made in Japan, ensuring a high-quality product. The vibrant green color and distinctively rich flavor of the KitKat Matcha Chocolat are a testament to the region's dedication to preserving the art of tea making. This flavor is a must-try for those who appreciate the blend of sweet and savory flavors.";
+}
+
+if(type=="hazelnut"){
+title="Hazelnut KitKat";
+text="A nutty chocolate flavour loved by chocolate fans.The hazelnut-flavored KitKat offers a delightful twist on the classic KitKat experience. With its roasted hazelnut pieces blended into the crisp wafer and smooth chocolate, this KitKat provides a rich, nutty flavor that is perfect for any occasion. The KitKat Delights Hazelnut Wafer Chocolate Bar, for example, features layers of rich chocolate coating with crunchy hazelnut bits and signature KitKat crispy wafer. This product is available for online delivery and can be purchased from various online retailers.";
+}
+
+document.getElementById("flavourTitle").innerText=title;
+document.getElementById("flavourText").innerText=text;
+
+document.getElementById("popup").style.display="flex";
+
+}
+
+function closePopup(){
+document.getElementById("popup").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
